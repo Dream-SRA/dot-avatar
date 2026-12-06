@@ -45,14 +45,27 @@ This is not a universal avatar format. The [public guide for web Pets](https://l
 
 ### 3. Pointer tracking uses 16 separate directions
 
+![Pointer angle reference: zero at the top, clockwise in 22.5° steps](pointer-angle-scale.svg)
+
 ![Sixteen gaze directions, clockwise from up](pointer.png)
 
 1. Start from a single rest frame. Keep the head and scale fixed; move only the pupils.
 2. Make 16 directions around the avatar's center: **up = 0°**, then clockwise in **22.5°** increments. Frame 01 is up, 05 right, 09 down, and 13 left.
-3. Put directions 01–08 in **row 10**, and 09–16 in **row 11**, left to right. The app selects a frame based on the pointer direction rather than playing the row. A PNG alone cannot enable pointer tracking.
+3. Put directions 01–08 in **row 10**, and 09–16 in **row 11**, left to right. In pointer-tracking mode, a client can select a frame by pointer direction instead of playing the row. This is the direction layout, not a guarantee that a client uses those rows only for tracking. A PNG alone cannot enable pointer tracking.
 4. Test by holding the pointer above, right, below, and left of the avatar. The gaze should hold each direction instead of continuing around the circle.
 
 [Download the transparent mannequin sprite sheet](mannequin-sheet.png). The dimensions and filled cells passed format validation. We did not install the mannequin as the active avatar or verify its playback in the client.
+
+### 4. What the “Dot is thinking” test showed
+
+Yulia's test gave every physical row its own color and marked each frame with a different number of bars. This separated row selection from playback order within a row. Rows below are numbered from 1, top to bottom.
+
+| Where we tested | Idle | During Dot activity (“Dot is thinking”) |
+| --- | --- | --- |
+| Chat header on Android | Row **1** | Row **9** |
+| Windows app | Row **1** | Row **10** was observed looping |
+
+On Android, both rows played six frames from left to right. Row 9 appeared during search and reading and when sending a prepared reply: it signals visible activity, not reasoning specifically. On Windows, row 10 was seen during Dot activity; the exact trigger and whether it works independently of pointer movement are not yet verified. **Row 10 also holds the first eight directions in the pointer-tracking layout**: replacing it with a separate reaction removes those gaze frames from the sheet. These observations do not establish how other clients or all avatar locations behave.
 
 ## 10 steps
 
