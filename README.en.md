@@ -27,6 +27,14 @@ The mannequin is only an illustration. The app gets **flat PNG frames**, not a 3
 
 Frame 01 is rest, 02–05 raise the hand, 06–12 wave, 13–15 lower the hand, and 16 is the same rest PNG as 01. The camera and the mannequin's footing stay fixed. The example stores 01–08 in row 2 and 09–16 in row 3, left to right. **Storage order does not guarantee playback across two rows:** the app can select them as separate states. For one complete gesture in an eight-frame slot, fit the whole gesture into one row: rest → lift → wave → lower → rest.
 
+#### Practical version: one row, eight frames
+
+![The entire wave in one row of eight frames](motion-one-row.png)
+
+Take frames **01, 03, 05, 07, 10, 13, 15, and 16** from the storyboard above. Renumber them 01–08 and place them left to right **in one eight-frame row**: rest → lift → wave out and in → lower → rest. The new frame 08 matches the new frame 01 pixel for pixel.
+
+[Download the full transparent sheet with the wave in one row](mannequin-sheet-wave-8.png). The entire wave is in row 2; row 3 holds rest frames instead of the second half of the gesture. Pointer directions are unchanged in rows 10–11. The sheet passed format validation; we did not test triggering this gesture in Dot.
+
 ### 2. How many cells does this format require?
 
 ![The Dot v2 sheet map with the number of required frames per row](sheet-map.png)
