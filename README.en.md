@@ -37,7 +37,7 @@ Take frames **01, 03, 05, 07, 10, 13, 15, and 16** from the storyboard above. Re
 
 ### 2. How many cells does this format require?
 
-![The Dot v2 sheet map with the number of required frames per row](sheet-map.png)
+![The Dot v2 sheet map with the number of required frames per row](sheet-map-v2.svg)
 
 The verified **Dot v2** sheet is a transparent **1536 × 2288 px** PNG. It uses **192 × 208 px** cells in **11 rows × 8 columns**. Fill **73 of 88 cells**: `6, 8, 8, 4, 5, 8, 6, 6, 6, 8, 8` from top to bottom. Fill each row from the left; leave the remaining **15 cells** transparent. Grid lines, numbers, and labels belong in the diagram only. 73 is the number of occupied cells, not the number of unique drawings; the rest frame can be reused.
 

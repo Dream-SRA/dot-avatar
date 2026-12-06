@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
+<title id="title">Карта листа Dot v2 / Dot v2 sprite sheet layout</title><desc id="desc">Eleven rows and eight columns. Observed idle on row 1, Windows thinking on row 8, Android activity on row 9; pointer directions in rows 10 and 11.</desc>
+<rect width="1200" height="980" rx="26" fill="#101c2b"/>
+<g font-family="DejaVu Sans, sans-serif" dominant-baseline="central">
+<text x="48" y="55" fill="#e7edfa" font-size="42" font-weight="700" text-anchor="start">Карта листа Dot v2</text>
+<text x="49" y="100" fill="#b0c2d9" font-size="21" font-weight="500" text-anchor="start">Sprite sheet layout · PNG 1536 × 2288 · 192 × 208 px per cell</text>
+<text x="49" y="149" fill="#b0c2d9" font-size="14" font-weight="700" text-anchor="start">СТРОКА / ROW</text>
+<text x="1129" y="149" fill="#b0c2d9" font-size="14" font-weight="700" text-anchor="middle">КАДРОВ</text>
+<text x="474" y="149" fill="#b0c2d9" font-size="17" font-weight="700" text-anchor="middle">1</text>
+<text x="554" y="149" fill="#b0c2d9" font-size="17" font-weight="700" text-anchor="middle">2</text>
+<text x="634" y="149" fill="#b0c2d9" font-size="17" font-weight="700" text-anchor="middle">3</text>
+<text x="714" y="149" fill="#b0c2d9" font-size="17" font-weight="700" text-anchor="middle">4</text>
+<text x="794" y="149" fill="#b0c2d9" font-size="17" font-weight="700" text-anchor="middle">5</text>
+<text x="874" y="149" fill="#b0c2d9" font-size="17" font-weight="700" text-anchor="middle">6</text>
+<text x="954" y="149" fill="#b0c2d9" font-size="17" font-weight="700" text-anchor="middle">7</text>
+<text x="1034" y="149" fill="#b0c2d9" font-size="17" font-weight="700" text-anchor="middle">8</text>
+<rect x="36" y="171" width="1128" height="54" rx="9" fill="#192739" stroke="#32395e"/>
+<text x="49" y="195" fill="#bdc8ff" font-size="24" font-weight="700" text-anchor="start">01</text>
+<text x="113" y="187" fill="#eff4ff" font-size="21" font-weight="700" text-anchor="start">Покой</text>
+<text x="113" y="209" fill="#b5c3d8" font-size="14" font-weight="500" text-anchor="start">Idle · Android &amp; Windows</text>
+<rect x="439" y="179" width="70" height="37" rx="8" fill="#32395e" stroke="#455772"/>
+<text x="474" y="197" fill="#bdc8ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="519" y="179" width="70" height="37" rx="8" fill="#32395e" stroke="#455772"/>
+<text x="554" y="197" fill="#bdc8ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="599" y="179" width="70" height="37" rx="8" fill="#32395e" stroke="#455772"/>
+<text x="634" y="197" fill="#bdc8ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="679" y="179" width="70" height="37" rx="8" fill="#32395e" stroke="#455772"/>
+<text x="714" y="197" fill="#bdc8ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="759" y="179" width="70" height="37" rx="8" fill="#32395e" stroke="#455772"/>
+<text x="794" y="197" fill="#bdc8ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="839" y="179" width="70" height="37" rx="8" fill="#32395e" stroke="#455772"/>
+<text x="874" y="197" fill="#bdc8ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="919" y="179" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="954" y="197" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<rect x="999" y="179" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="1034" y="197" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<text x="1129" y="197" fill="#bdc8ff" font-size="21" font-weight="700" text-anchor="middle">6</text>
+<text x="49" y="255" fill="#98bee0" font-size="24" font-weight="700" text-anchor="start">02</text>
+<text x="113" y="247" fill="#eff4ff" font-size="21" font-weight="700" text-anchor="start">Пример движения A</text>
+<text x="113" y="269" fill="#b5c3d8" font-size="14" font-weight="500" text-anchor="start">Example motion A</text>
+<rect x="439" y="239" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="474" y="257" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">01</text>
+<rect x="519" y="239" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="554" y="257" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">02</text>
+<rect x="599" y="239" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="634" y="257" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">03</text>
+<rect x="679" y="239" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="714" y="257" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">04</text>
+<rect x="759" y="239" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="794" y="257" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">05</text>
+<rect x="839" y="239" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="874" y="257" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">06</text>
+<rect x="919" y="239" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="954" y="257" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">07</text>
+<rect x="999" y="239" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="1034" y="257" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">08</text>
+<text x="1129" y="257" fill="#98bee0" font-size="21" font-weight="700" text-anchor="middle">8</text>
+<text x="49" y="315" fill="#98bee0" font-size="24" font-weight="700" text-anchor="start">03</text>
+<text x="113" y="307" fill="#eff4ff" font-size="21" font-weight="700" text-anchor="start">Пример движения B</text>
+<text x="113" y="329" fill="#b5c3d8" font-size="14" font-weight="500" text-anchor="start">Example motion B</text>
+<rect x="439" y="299" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="474" y="317" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">09</text>
+<rect x="519" y="299" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="554" y="317" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">10</text>
+<rect x="599" y="299" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="634" y="317" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">11</text>
+<rect x="679" y="299" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="714" y="317" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">12</text>
+<rect x="759" y="299" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="794" y="317" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">13</text>
+<rect x="839" y="299" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="874" y="317" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">14</text>
+<rect x="919" y="299" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="954" y="317" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">15</text>
+<rect x="999" y="299" width="70" height="37" rx="8" fill="#25384d" stroke="#455772"/>
+<text x="1034" y="317" fill="#98bee0" font-size="16" font-weight="600" text-anchor="middle">16</text>
+<text x="1129" y="317" fill="#98bee0" font-size="21" font-weight="700" text-anchor="middle">8</text>
+<text x="49" y="375" fill="#9faec6" font-size="24" font-weight="700" text-anchor="start">04</text>
+<text x="113" y="367" fill="#eff4ff" font-size="21" font-weight="700" text-anchor="start">Другой слот</text>
+<text x="113" y="389" fill="#b5c3d8" font-size="14" font-weight="500" text-anchor="start">Other slot</text>
+<rect x="439" y="359" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="474" y="377" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="519" y="359" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="554" y="377" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="599" y="359" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="634" y="377" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="679" y="359" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="714" y="377" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="759" y="359" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="794" y="377" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<rect x="839" y="359" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="874" y="377" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<rect x="919" y="359" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="954" y="377" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<rect x="999" y="359" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="1034" y="377" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<text x="1129" y="377" fill="#9faec6" font-size="21" font-weight="700" text-anchor="middle">4</text>
+<text x="49" y="435" fill="#9faec6" font-size="24" font-weight="700" text-anchor="start">05</text>
+<text x="113" y="427" fill="#eff4ff" font-size="21" font-weight="700" text-anchor="start">Другой слот</text>
+<text x="113" y="449" fill="#b5c3d8" font-size="14" font-weight="500" text-anchor="start">Other slot</text>
+<rect x="439" y="419" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="474" y="437" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="519" y="419" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="554" y="437" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="599" y="419" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="634" y="437" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="679" y="419" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="714" y="437" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="759" y="419" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="794" y="437" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="839" y="419" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="874" y="437" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<rect x="919" y="419" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="954" y="437" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<rect x="999" y="419" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="1034" y="437" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<text x="1129" y="437" fill="#9faec6" font-size="21" font-weight="700" text-anchor="middle">5</text>
+<text x="49" y="495" fill="#9faec6" font-size="24" font-weight="700" text-anchor="start">06</text>
+<text x="113" y="487" fill="#eff4ff" font-size="21" font-weight="700" text-anchor="start">Другой слот</text>
+<text x="113" y="509" fill="#b5c3d8" font-size="14" font-weight="500" text-anchor="start">Other slot</text>
+<rect x="439" y="479" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="474" y="497" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="519" y="479" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="554" y="497" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="599" y="479" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="634" y="497" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="679" y="479" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="714" y="497" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="759" y="479" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="794" y="497" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="839" y="479" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="874" y="497" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="919" y="479" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="954" y="497" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="999" y="479" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="1034" y="497" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<text x="1129" y="497" fill="#9faec6" font-size="21" font-weight="700" text-anchor="middle">8</text>
+<text x="49" y="555" fill="#9faec6" font-size="24" font-weight="700" text-anchor="start">07</text>
+<text x="113" y="547" fill="#eff4ff" font-size="21" font-weight="700" text-anchor="start">Другой слот</text>
+<text x="113" y="569" fill="#b5c3d8" font-size="14" font-weight="500" text-anchor="start">Other slot</text>
+<rect x="439" y="539" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="474" y="557" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="519" y="539" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="554" y="557" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="599" y="539" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="634" y="557" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="679" y="539" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="714" y="557" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="759" y="539" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="794" y="557" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="839" y="539" width="70" height="37" rx="8" fill="#253447" stroke="#455772"/>
+<text x="874" y="557" fill="#9faec6" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="919" y="539" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="954" y="557" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<rect x="999" y="539" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="1034" y="557" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<text x="1129" y="557" fill="#9faec6" font-size="21" font-weight="700" text-anchor="middle">6</text>
+<rect x="36" y="591" width="1128" height="54" rx="9" fill="#192739" stroke="#3a2a66"/>
+<text x="49" y="615" fill="#ceb3ff" font-size="24" font-weight="700" text-anchor="start">08</text>
+<text x="113" y="607" fill="#ceb3ff" font-size="21" font-weight="700" text-anchor="start">Dot думает · Windows</text>
+<text x="113" y="629" fill="#b5c3d8" font-size="14" font-weight="500" text-anchor="start">Dot activity · Windows</text>
+<rect x="439" y="599" width="70" height="37" rx="8" fill="#3a2a66" stroke="#455772"/>
+<text x="474" y="617" fill="#ceb3ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="519" y="599" width="70" height="37" rx="8" fill="#3a2a66" stroke="#455772"/>
+<text x="554" y="617" fill="#ceb3ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="599" y="599" width="70" height="37" rx="8" fill="#3a2a66" stroke="#455772"/>
+<text x="634" y="617" fill="#ceb3ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="679" y="599" width="70" height="37" rx="8" fill="#3a2a66" stroke="#455772"/>
+<text x="714" y="617" fill="#ceb3ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="759" y="599" width="70" height="37" rx="8" fill="#3a2a66" stroke="#455772"/>
+<text x="794" y="617" fill="#ceb3ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="839" y="599" width="70" height="37" rx="8" fill="#3a2a66" stroke="#455772"/>
+<text x="874" y="617" fill="#ceb3ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="919" y="599" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="954" y="617" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<rect x="999" y="599" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="1034" y="617" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<text x="1129" y="617" fill="#ceb3ff" font-size="21" font-weight="700" text-anchor="middle">6</text>
+<rect x="36" y="651" width="1128" height="54" rx="9" fill="#192739" stroke="#1e3e57"/>
+<text x="49" y="675" fill="#a2d6ff" font-size="24" font-weight="700" text-anchor="start">09</text>
+<text x="113" y="667" fill="#a2d6ff" font-size="21" font-weight="700" text-anchor="start">Dot думает · Android</text>
+<text x="113" y="689" fill="#b5c3d8" font-size="14" font-weight="500" text-anchor="start">Dot activity · Android</text>
+<rect x="439" y="659" width="70" height="37" rx="8" fill="#1e3e57" stroke="#455772"/>
+<text x="474" y="677" fill="#a2d6ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="519" y="659" width="70" height="37" rx="8" fill="#1e3e57" stroke="#455772"/>
+<text x="554" y="677" fill="#a2d6ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="599" y="659" width="70" height="37" rx="8" fill="#1e3e57" stroke="#455772"/>
+<text x="634" y="677" fill="#a2d6ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="679" y="659" width="70" height="37" rx="8" fill="#1e3e57" stroke="#455772"/>
+<text x="714" y="677" fill="#a2d6ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="759" y="659" width="70" height="37" rx="8" fill="#1e3e57" stroke="#455772"/>
+<text x="794" y="677" fill="#a2d6ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="839" y="659" width="70" height="37" rx="8" fill="#1e3e57" stroke="#455772"/>
+<text x="874" y="677" fill="#a2d6ff" font-size="16" font-weight="600" text-anchor="middle">·</text>
+<rect x="919" y="659" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="954" y="677" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<rect x="999" y="659" width="70" height="37" rx="8" fill="#152132" stroke="#314056"/>
+<text x="1034" y="677" fill="#7e91ac" font-size="16" font-weight="600" text-anchor="middle">—</text>
+<text x="1129" y="677" fill="#a2d6ff" font-size="21" font-weight="700" text-anchor="middle">6</text>
+<rect x="36" y="711" width="1128" height="54" rx="9" fill="#192739" stroke="#193d3c"/>
+<text x="49" y="735" fill="#9de0cd" font-size="24" font-weight="700" text-anchor="start">10</text>
+<text x="113" y="727" fill="#eff4ff" font-size="21" font-weight="700" text-anchor="start">Мышь · 0°–157,5°</text>
+<text x="113" y="749" fill="#b5c3d8" font-size="14" font-weight="500" text-anchor="start">Pointer · 0°–157.5°</text>
+<rect x="439" y="719" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="474" y="737" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">0°</text>
+<rect x="519" y="719" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="554" y="737" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">22.5°</text>
+<rect x="599" y="719" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="634" y="737" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">45°</text>
+<rect x="679" y="719" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="714" y="737" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">67.5°</text>
+<rect x="759" y="719" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="794" y="737" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">90°</text>
+<rect x="839" y="719" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="874" y="737" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">112.5°</text>
+<rect x="919" y="719" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="954" y="737" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">135°</text>
+<rect x="999" y="719" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="1034" y="737" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">157.5°</text>
+<text x="1129" y="737" fill="#9de0cd" font-size="21" font-weight="700" text-anchor="middle">8</text>
+<rect x="36" y="771" width="1128" height="54" rx="9" fill="#192739" stroke="#193d3c"/>
+<text x="49" y="795" fill="#9de0cd" font-size="24" font-weight="700" text-anchor="start">11</text>
+<text x="113" y="787" fill="#eff4ff" font-size="21" font-weight="700" text-anchor="start">Мышь · 180°–337,5°</text>
+<text x="113" y="809" fill="#b5c3d8" font-size="14" font-weight="500" text-anchor="start">Pointer · 180°–337.5°</text>
+<rect x="439" y="779" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="474" y="797" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">180°</text>
+<rect x="519" y="779" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="554" y="797" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">202.5°</text>
+<rect x="599" y="779" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="634" y="797" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">225°</text>
+<rect x="679" y="779" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="714" y="797" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">247.5°</text>
+<rect x="759" y="779" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="794" y="797" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">270°</text>
+<rect x="839" y="779" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="874" y="797" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">292.5°</text>
+<rect x="919" y="779" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="954" y="797" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">315°</text>
+<rect x="999" y="779" width="70" height="37" rx="8" fill="#193d3c" stroke="#455772"/>
+<text x="1034" y="797" fill="#9de0cd" font-size="16" font-weight="600" text-anchor="middle">337.5°</text>
+<text x="1129" y="797" fill="#9de0cd" font-size="21" font-weight="700" text-anchor="middle">8</text>
+<text x="49" y="851" fill="#edf3ff" font-size="20" font-weight="700" text-anchor="start">73 заполнены / filled     ·     15 прозрачные / transparent</text>
+<text x="49" y="896" fill="#c3d0e5" font-size="19" font-weight="500" text-anchor="start">Строки 1, 8 и 9: наблюдения в тесте Dot. 10–11: раскладка для мыши.</text>
+<text x="49" y="932" fill="#b0c2d9" font-size="18" font-weight="500" text-anchor="start">Rows 1, 8 and 9: observed in our Dot test. Rows 10–11: pointer-direction layout.</text>
+</g></svg>
