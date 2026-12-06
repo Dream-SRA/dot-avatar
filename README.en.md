@@ -17,6 +17,35 @@
 
 The artwork can be identical. The difference is **what selects the next frame**. Before building the full set, fill in a [motion card](TEMPLATE.md#english) for one gesture: where it starts, what it looks like, and what triggers it.
 
+## A worked example with a 3D mannequin
+
+The mannequin is only an illustration. The app gets **flat PNG frames**, not a 3D model.
+
+### 1. Motion: base pose → wave → the same base pose
+
+![Sixteen frames from rest through a wave and back to rest](motion.png)
+
+Frame 01 is rest, 02–05 raise the hand, 06–12 wave, 13–15 lower the hand, and 16 is the same rest PNG as 01. The camera and the mannequin's footing stay fixed. The example stores 01–08 in row 2 and 09–16 in row 3, left to right. **Storage order does not guarantee playback across two rows:** the app can select them as separate states. For one complete gesture in an eight-frame slot, fit the whole gesture into one row: rest → lift → wave → lower → rest.
+
+### 2. How many cells does this format require?
+
+![The Dot v2 sheet map with the number of required frames per row](sheet-map.png)
+
+The verified **Dot v2** sheet is a transparent **1536 × 2288 px** PNG. It uses **192 × 208 px** cells in **11 rows × 8 columns**. Fill **73 of 88 cells**: `6, 8, 8, 4, 5, 8, 6, 6, 6, 8, 8` from top to bottom. Fill each row from the left; leave the remaining **15 cells** transparent. Grid lines, numbers, and labels belong in the diagram only. 73 is the number of occupied cells, not the number of unique drawings; the rest frame can be reused.
+
+This is not a universal avatar format. The [public guide for web Pets](https://learn.chatgpt.com/docs/pets), for example, specifies **1536 × 1872 px**. The two sheets are not interchangeable.
+
+### 3. Pointer tracking uses 16 separate directions
+
+![Sixteen gaze directions, clockwise from up](pointer.png)
+
+1. Start from a single rest frame. Keep the head and scale fixed; move only the pupils.
+2. Make 16 directions around the avatar's center: **up = 0°**, then clockwise in **22.5°** increments. Frame 01 is up, 05 right, 09 down, and 13 left.
+3. Put directions 01–08 in **row 10**, and 09–16 in **row 11**, left to right. The app selects a frame based on the pointer direction rather than playing the row. A PNG alone cannot enable pointer tracking.
+4. Test by holding the pointer above, right, below, and left of the avatar. The gaze should hold each direction instead of continuing around the circle.
+
+[Download the transparent mannequin sprite sheet](mannequin-sheet.png). The dimensions and filled cells passed format validation. We did not install the mannequin as the active avatar or verify its playback in the client.
+
 ## 10 steps
 
 1. **Choose the look.** Start with one image or take different cues from several. Make one portrait and preview it inside the actual avatar circle at display size. Is the silhouette still recognizable? Are important details cropped? Get that one image right before making dozens of frames.
