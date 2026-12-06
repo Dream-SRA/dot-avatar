@@ -54,6 +54,15 @@ This is not a universal avatar format. The [public guide for web Pets](https://l
 3. Put directions 01–08 in **row 10**, and 09–16 in **row 11**, left to right. In pointer-tracking mode, a client can select a frame by pointer direction instead of playing the row. This is the direction layout, not a guarantee that a client uses those rows only for tracking. A PNG alone cannot enable pointer tracking.
 4. Test by holding the pointer above, right, below, and left of the avatar. The gaze should hold each direction instead of continuing around the circle.
 
+**Angle in each cell.** Columns 1–8 in the table are ordered left to right within each row.
+
+| Row | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **10** | 0° | 22.5° | 45° | 67.5° | 90° | 112.5° | 135° | 157.5° |
+| **11** | 180° | 202.5° | 225° | 247.5° | 270° | 292.5° | 315° | 337.5° |
+
+**Windows observation:** moving the pointer in the test showed the light-gray row 10 and the gold row 11 in the Dot side card. The pointer directly above (0°) selected the first cell in row 10; directly below (180°), it selected the first cell in row 11. The bars matched the listed cells at the angles reported in the test. This is frame selection by pointer position, not timed playback. The exact switching thresholds between angles were not measured.
+
 [Download the transparent mannequin sprite sheet](mannequin-sheet.png). The dimensions and filled cells passed format validation. We did not install the mannequin as the active avatar or verify its playback in the client.
 
 ### 4. What the “Dot is thinking” test showed
