@@ -63,9 +63,9 @@ Yulia's test gave every physical row its own color and marked each frame with a 
 | Where we tested | Idle | During Dot activity (“Dot is thinking”) |
 | --- | --- | --- |
 | Chat header on Android | Row **1** | Row **9** |
-| Windows app | Row **1** | Row **10** was observed looping |
+| Chat header in the Windows app | Row **1** | Row **8** during “Thinking” |
 
-On Android, both rows played six frames from left to right. Row 9 appeared during search and reading and when sending a prepared reply: it signals visible activity, not reasoning specifically. On Windows, row 10 was seen during Dot activity; the exact trigger and whether it works independently of pointer movement are not yet verified. **Row 10 also holds the first eight directions in the pointer-tracking layout**: replacing it with a separate reaction removes those gaze frames from the sheet. These observations do not establish how other clients or all avatar locations behave.
+On Android, both rows played six frames from left to right. Row 9 appeared during search and reading and when sending a prepared reply: it signals visible activity, not reasoning specifically. On Windows, we initially took the dark avatar for gray row 10. Comparing the screenshot with the sprite sheet identified row 8 in the chat header while the status read “Thinking.” In a second screenshot with the same “Thinking” status, the header displayed row 1 while the side-panel avatar displayed row 8. These two locations can display different rows. Row 10 is not confirmed as a Dot activity reaction. **Row 10 also holds the first eight directions in the pointer-tracking layout**: replacing it with a separate reaction removes those gaze frames from the sheet. These observations do not establish how other clients or all avatar locations behave.
 
 ## 10 steps
 
